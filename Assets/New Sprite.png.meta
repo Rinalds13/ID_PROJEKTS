@@ -1,22 +1,10 @@
 fileFormatVersion: 2
-guid: 9e6e1e2bb575043bbb1d21a1b5f41e46
+guid: e3b756a2680ec499183417c4b91be807
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -489174538623969144
-    second: Audio-Tape-PNG-Photos_0
-  - first:
-      213: -542668489578379785
-    second: Audio-Tape-PNG-Photos_1
-  - first:
-      213: -1400929692772813449
-    second: Audio-Tape-PNG-Photos_2
-  - first:
-      213: 1968460194990581164
-    second: Audio-Tape-PNG-Photos_3
-  - first:
-      213: -7202342189961035549
-    second: Audio-Tape-PNG-Photos_4
+      213: -69228392967884597
+    second: New Sprite_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -58,12 +46,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 1024
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -127,79 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Audio-Tape-PNG-Photos_0
+      name: New Sprite_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 10
-        width: 398
-        height: 342
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8881720595a1639f0800000000000000
-      internalID: -489174538623969144
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Audio-Tape-PNG-Photos_1
-      rect:
-        serializedVersion: 2
-        x: 393
-        y: 190
-        width: 7
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7f502e742ed0878f0800000000000000
-      internalID: -542668489578379785
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Audio-Tape-PNG-Photos_2
-      rect:
-        serializedVersion: 2
-        x: 172
-        y: 9
-        width: 12
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 775bafaedd5ee8ce0800000000000000
-      internalID: -1400929692772813449
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Audio-Tape-PNG-Photos_3
-      rect:
-        serializedVersion: 2
-        x: 211
         y: 0
-        width: 33
-        height: 33
+        width: 1024
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -208,30 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ca5e8e43e10615b10800000000000000
-      internalID: 1968460194990581164
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Audio-Tape-PNG-Photos_4
-      rect:
-        serializedVersion: 2
-        x: 240
-        y: 12
-        width: 10
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3e0409810f32c0c90800000000000000
-      internalID: -7202342189961035549
+      spriteID: bc037c4b42d0a0ff0800000000000000
+      internalID: -69228392967884597
       vertices: []
       indices: 
       edges: []
@@ -240,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -250,11 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Audio-Tape-PNG-Photos_0: -489174538623969144
-      Audio-Tape-PNG-Photos_1: -542668489578379785
-      Audio-Tape-PNG-Photos_2: -1400929692772813449
-      Audio-Tape-PNG-Photos_3: 1968460194990581164
-      Audio-Tape-PNG-Photos_4: -7202342189961035549
+      New Sprite_0: -69228392967884597
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
