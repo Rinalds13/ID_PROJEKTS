@@ -1,60 +1,47 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
 {
     public float speed = 5f;
     public float jumpForce = 7f;
 
-    [Header("Ground Check")]
-    public Transform groundCheck;
-    public float groundCheckRadius = 0.2f;
-    public LayerMask groundLayer;
-
     private Rigidbody2D rb;
-    private float horizontalInput;
-    private bool jumpPressed;
     private bool isGrounded;
 
-    void Awake()
+    void Start()
     {
         rb = GetComponent<Rigidbody2D>();
     }
 
     void Update()
     {
-        // Read input every frame on both Windows and macOS
-        horizontalInput = Input.GetAxisRaw("Horizontal");
+        float movement = Input.GetAxisRaw("Horizontal");
 
-        if (Input.GetButtonDown("Jump") && isGrounded)
+        rb.linearVelocity = new Vector2(
+            movement * speed, rb.linearVelocity.y);
+
+        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
-            jumpPressed = true;
+            rb.linearVelocity = new Vector2(
+                rb.linearVelocity.x, jumpForce);
+
+            isGrounded = false;
         }
     }
 
-    void FixedUpdate()
+    void OnCollisionEnter2D(Collision2D collision)
     {
-        // Check if grounded using a small circle at the player's feet
-        if (groundCheck != null)
+        if (collision.gameObject.CompareTag("Ground"))
         {
-            isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
-        }
-
-        // Apply horizontal velocity in FixedUpdate for consistent physics
-        rb.linearVelocity = new Vector2(horizontalInput * speed, rb.linearVelocity.y);
-
-        // Apply jump impulse cleanly
-        if (jumpPressed)
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            jumpPressed = false;
+            isGrounded = true;
         }
     }
 
-    void OnDrawGizmosSelected()
+    void OnCollisionExit2D(Collision2D collision)
     {
-        if (groundCheck == null) return;
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            isGrounded = false;
+        }
     }
 }
