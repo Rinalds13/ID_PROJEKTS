@@ -353,6 +353,7 @@ GameObject:
   - component: {fileID: 1141807883}
   - component: {fileID: 1141807882}
   - component: {fileID: 1141807885}
+  - component: {fileID: 1141807886}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -478,6 +479,21 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &1141807886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1141807881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8987a84746a7b407d9aefa4c0208b8c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
+  player: {fileID: 21563773}
+  smoothSpeed: 5
+  yOffset: 2
 --- !u!1 &1625293432
 GameObject:
   m_ObjectHideFlags: 0
