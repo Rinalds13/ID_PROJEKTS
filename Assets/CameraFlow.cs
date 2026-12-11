@@ -3,21 +3,31 @@ using UnityEngine;
 public class CameraFollow : MonoBehaviour
 {
     public Transform player;
+    public Collider2D ground;
     public float smoothSpeed = 5f;
-    public float yOffset = 2f;
+    public float visibleFloor = 1f;
+
+    private Camera cam;
+
+    void Start()
+    {
+        cam = GetComponent<Camera>();
+    }
 
     void LateUpdate()
     {
-        Vector3 position = new Vector3(
+        float x = Mathf.Lerp(
+            transform.position.x,
             player.position.x,
-            player.position.y + yOffset,
-            transform.position.z
+            smoothSpeed * Time.deltaTime
         );
 
-        transform.position = Vector3.Lerp(
-            transform.position,
-            position,
-            smoothSpeed * Time.deltaTime
+        float y = ground.bounds.max.y
+            + cam.orthographicSize
+            - visibleFloor;
+
+        transform.position = new Vector3(
+            x, y, transform.position.z
         );
     }
 }

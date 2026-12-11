@@ -15,6 +15,8 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
 
     private bool isGrounded;
+    public bool IsGrounded => isGrounded;
+
 
 
 
